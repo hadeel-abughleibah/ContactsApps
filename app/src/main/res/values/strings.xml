@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts</string>
+    <string name="add_contact">Add contact</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_note">Note</string>
+    <string name="btn_email">Email</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="layout_grid">Grid</string>
+    <string name="layout_linear">Linear</string>
+    <string name="avatar_desc">Contact icon</string>
+    <string name="switch_layout">Switch Layout</string>
+
+</resources>
+

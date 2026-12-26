@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="contacts_green">#1E8E3E</color>
+    <color name="contacts_green_dark">#137333</color>
+    <color name="contacts_green_light">#E8F5E9</color>
+    <color name="contacts_green_track">#A5D6A7</color>
+    <color name="contacts_white">#FFFFFF</color>
+    <color name="contacts_danger">#C62828</color>
+    <color name="contacts_text_secondary">#5F6368</color>
+</resources>
